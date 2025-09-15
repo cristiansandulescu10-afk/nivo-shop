@@ -1,0 +1,5 @@
+git init
+git remote add origin https://github.com/USERNAME/nivo-shop.git
+git add .
+git commit -m "Initial commit - Nivo.ro"
+git push -u origin main
